@@ -226,8 +226,8 @@
       <div id="burn-tap-hint">✏ TAP TO SET GOAL</div>
     </div>
     <div id="progress-bar-bg"><div id="progress-bar-fill"></div></div>
-    <div id="goal-edit">
-      <input type="number" inputmode="decimal" id="goal-input" placeholder="e.g. 2500">
+    <div id="goal-edit" onclick="event.stopPropagation()">
+      <input type="number" inputmode="decimal" id="goal-input" placeholder="e.g. 2500" onclick="event.stopPropagation()">
       <button id="goal-save-btn" onclick="saveGoal(event)">SET</button>
     </div>
   </div>
